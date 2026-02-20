@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside>
+        <div class="sideBarTexts">
+            <p class="someText">SOME</p>
+            <p class="nameText">NAME</p>
+        </div>
+        <div class="sideBarLinks">
+            <a href="#home">PORTFOLIO</a>
+            <a href="#about">ABOUT ME</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+    </aside>
+    <main id="home">
+        <!--Images Section-->
+        <section class="sectionImages">
+            <img src="images/natureboy.jpg" alt="nature boy">
+            <img src="images/boy.jpg" alt="boy">
+            <img src="images/girl.jpg" alt="gir">
+            <img src="images/girl_mountain.jpg" alt="gir mountain">
+            <img src="images/man_bench.jpg" alt="man bench">
+            <img src="images/girl_train.jpg" alt="gir train">
+            <img src="images/closegirl.jpg" alt="close girl">
+            <img src="images/natureboy.jpg" alt="nature boy">
+            <img src="images/boy.jpg" alt="boy">
+        </section>
+
+        <!-- About_Me Section-->
+        <section id="about">
+            <div class="aboutMeDiv">
+                <h2>About Me</h2>
+
+                <img src="images/avatar_hat.jpg" alt="avatar hat" width="100%">
+
+                <div class="aboutText">
+                    <h3>My Name</h3>
+                    <p>
+                        Some text about me. I love taking photos of people. I am passionate about
+                        design and creating websites. This is just a simple example to practice HTML.
+                    </p>
+
+                    <p>Email: example@example.com</p>
+                    <p>Phone: 123456789</p>
+
+                    <hr>
+
+                    <button class="downloadBtn">Download Resume</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Contact_Me Section-->
+        <section id="contact">
+            <div class="contactMeDiv">
+                <h2>Contact Me</h2>
+
+                <p>Do you want me to photograph you? Fill out the form and fill me in with the details :) I love meeting
+                    new people!
+                </p>
+
+                <form>
+                    <label for="name">Name</label>
+                    <input id="name" type="text" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" type="text" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!--Footer Section-->
+    <footer>
+        <p>Powered by <a href="https://www.linkedin.com/in/hossam-alzoubi-/" target="_blank" class="footerLink">HOSSAM</a>
+        </p>
+    </footer>
+</body>
+
+</html>
